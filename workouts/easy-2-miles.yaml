@@ -1,0 +1,6 @@
+name: Easy 2 miles
+description: Short warm-up, steady easy running, default cool-down.
+segments:
+  - { distance: 0.25 mi, speed: 3.5, incline: 1, label: Warm-up }
+  - { distance: 1.75 mi, speed: 5.5, incline: 1, label: Easy }
+cooldown: default

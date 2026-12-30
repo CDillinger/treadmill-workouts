@@ -1,0 +1,8 @@
+name: Intervals 4x half-mile
+segments:
+  - { distance: 0.25 mi, speed: 3.5, incline: 1, label: Warm-up }
+  - repeat: 4
+    segments:
+      - { distance: 0.5 mi, speed: 6.5, incline: 1, label: Run }
+      - { distance: 0.25 mi, speed: 4.0, label: Recover }
+cooldown: default

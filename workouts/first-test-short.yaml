@@ -1,0 +1,7 @@
+name: First test (short, slow)
+description: For the first supervised test. About 0.3 miles at walking speeds.
+segments:
+  - { distance: 0.1 mi, speed: 2.0, label: Slow }
+  - { distance: 0.1 mi, speed: 2.5, incline: 1, label: A bit faster }
+  - { distance: 0.1 mi, speed: 2.0, label: Slow again }
+cooldown: { ramp: 20s, walk: 20s, speed: 1.5 }
