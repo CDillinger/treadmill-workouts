@@ -1,0 +1,5 @@
+name: Thursday easy
+description: Easy run at 6.4 mph (about 9:23/mi), 1% incline. Keep HR at 150 or below; if it creeps up, press speed down on the console (your change holds until the workout ends). About 26 min plus a 2-min cool-down.
+segments:
+  - { distance: 2.75 mi, speed: 6.4, incline: 1, label: Easy }
+cooldown: default
