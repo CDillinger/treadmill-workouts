@@ -1,0 +1,7 @@
+name: Belt speed check
+description: About 1 minute. Walk 15 s at 2.0 mph, then the belt speeds up to 4.5 mph and holds 20 s once it's at speed, then slows to 2.0 mph and holds 20 s, then stops. Watch "REACHING SPEED…" on the ring and the "belt (from distance)" debug line.
+segments:
+  - { duration: 15s, timing: start, speed: 2.0, label: Walk }
+  - { duration: 20s, speed: 4.5, label: Speed up }
+  - { duration: 20s, speed: 2.0, label: Slow down }
+cooldown: none
