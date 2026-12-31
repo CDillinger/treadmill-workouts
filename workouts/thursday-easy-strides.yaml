@@ -1,9 +1,10 @@
 name: Thursday easy + strides
-description: Easy 6.4 mph at 1% incline, then 4 x ~20 s strides at 8.8 mph with about 70 s easy recovery between. Keep HR at 150 or below during the easy part. About 27 min plus a 2-min cool-down. Pick "Thursday easy" instead if your legs feel heavy.
+description: Easy 21 min at 6.4 mph, 1% incline (HR cap 150), then 4 x 20 s strides at 8.8 mph timed once the belt is up to speed, with 75 s easy recovery between. Skip to "Thursday easy" if your legs feel heavy.
+hrMax: 150
 segments:
-  - { distance: 2.25 mi, speed: 6.4, incline: 1, label: Easy }
+  - { duration: 21 min, speed: 6.4, incline: 1, label: Easy }
   - repeat: 4
     segments:
-      - { distance: 0.05 mi, speed: 8.8, incline: 1, label: Stride }
-      - { distance: 0.1 mi, speed: 5.0, incline: 1, label: Recover }
+      - { duration: 20s, speed: 8.8, incline: 1, hrMax: none, label: Stride }
+      - { duration: 75s, speed: 5.0, incline: 1, label: Recover }
 cooldown: default
