@@ -1,9 +1,11 @@
 name: Thursday easy + strides
-description: Easy 21 min at 6.4 mph, 1% incline (HR cap 150), then 4 x 20 s strides at 8.8 mph timed once the belt is up to speed, with 75 s easy recovery between. Skip to "Thursday easy" if your legs feel heavy.
+description: Easy 21 min at 6.4 mph, 1% incline (HR cap 150), then 4 x 20 s strides at 8.8 mph timed once the belt is up to speed, with 75 s easy recovery between. The strides are optional (the run screen asks before them).
 hrMax: 150
 segments:
   - { duration: 21 min, speed: 6.4, incline: 1, label: Easy }
   - repeat: 4
+    optional: true
+    label: Strides
     segments:
       - { duration: 20s, speed: 8.8, incline: 1, hrMax: none, label: Stride }
       - { duration: 75s, speed: 5.0, incline: 1, label: Recover }
